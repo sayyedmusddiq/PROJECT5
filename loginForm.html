@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <style>
+      * {
+        background-color: color
+          gradient(
+            to right,
+            rgb(183, 219, 244),
+            rgb(92, 79, 244),
+            rgb(183, 219, 244)
+          );
+        color: rgb(23, 26, 203);
+      }
+
+      h3 {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      form {
+        border: 2px solid rgb(11, 139, 207);
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+        width: 350px;
+        border-radius: 20px;
+        box-shadow: 10px 20px 100px rgb(28, 25, 200);
+      }
+
+      button {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+        margin-top: 10px;
+        background: none;
+        border: none;
+        background: rgb(54, 54, 224);
+        color: white;
+        padding: 5px;
+        border-radius: 5px;
+      }
+
+      input {
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Login</h3>
+    <form action="https://app.netlify.com/" method="post">
+      <table>
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td><input type="text" name="name" id="name" /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" name="email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label for="password">Password:</label></td>
+          <td><input type="password" name="password" id="password" /></td>
+        </tr>
+        <tr>
+          <td colspan="1" style="text-align: center"></td>
+          <td><button type="submit">SUBMIT</button></td>
+        </tr>
+      </table>
+    </form>
+
+    <h3>Course Registration Form</h3>
+
+    <form action="">
+      <table>
+        <tr>
+          <td><label for="fname">First Name:</label></td>
+          <td><input type="text" name="fname" id="fname" /></td>
+        </tr>
+        <tr>
+          <td><label for="sname">Surname:</label></td>
+          <td><input type="text" name="sname" id="sname" /></td>
+        </tr>
+        <tr>
+          <td><label for="mob">Mobile Number:</label></td>
+          <td><input type="tel" name="mob" id="mob" /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" name="email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label for="password">Password:</label></td>
+          <td><input type="password" name="password" id="password" /></td>
+        </tr>
+        <tr>
+          <td><label for="cpassword">Confirm Password:</label></td>
+          <td><input type="password" name="cpassword" id="cpassword" /></td>
+        </tr>
+        <tr>
+          <td><label for="dob">Date of Birth:</label></td>
+          <td><input type="date" name="dob" id="dob" /></td>
+        </tr>
+        <tr>
+          <td><label for="age">Age:</label></td>
+          <td><input type="number" name="age" id="age" min="18" max="65" /></td>
+        </tr>
+        <tr>
+          <td><label>Gender:</label></td>
+          <td class="radio-group">
+            <input type="radio" name="g" id="male" value="MALE" />
+            <label for="male">Male</label><br />
+            <input type="radio" name="g" id="female" value="FEMALE" />
+            <label for="female">Female</label><br />
+            <input type="radio" name="g" id="others" value="OTHERS" />
+            <label for="others">Others</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="selectcountry">Select Country:</label></td>
+          <td>
+            <select name="selectcountry" id="selectcountry">
+              <option value="IND">INDIA</option>
+              <option value="US">USA</option>
+              <option value="RS">RUSSIA</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="upload">Upload your Resume:</label></td>
+          <td><input type="file" name="upload" id="upload" /></td>
+        </tr>
+        <tr>
+          <td><label for="feedback">Feedback:</label></td>
+          <td><textarea name="feedback" id="feedback" rows="4"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align: center">
+            <button type="submit">Register Now</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
